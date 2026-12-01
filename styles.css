@@ -35,9 +35,14 @@
 .example-section .sample-card::before{inset:8px -5px -8px;transform:none;background:#5b293c}
 .example-section .sample-question{font:400 clamp(1.25rem,1.8vw,1.5rem)/1.45 Manrope,sans-serif;padding:0;text-align:left;letter-spacing:-.02em}
 .sample-answer{padding:18px;border:1px solid #c88a9b66;border-radius:18px;background:#24131e66}
-.sample-answer-label{display:block;color:#edc5d0;font:600 .875rem/1.5 Manrope,sans-serif}
-.example-section .sample-answer p{padding:0;margin-top:10px;font:400 1rem/1.65 Manrope,sans-serif;text-align:left;letter-spacing:0}
+.example-section .sample-answer p{padding:0;margin-top:0;font:400 1rem/1.65 Manrope,sans-serif;text-align:left;letter-spacing:0}
 .sample-answer-action{display:flex;justify-content:center;align-items:center;min-height:44px;margin-top:18px;padding:10px 14px;border:1px solid #be7b8e;border-radius:12px;background:#8b4057;color:#fff0f4;font:600 .875rem/1.4 Manrope,sans-serif;text-align:center;transition:background .16s}
 .sample-answer-action:hover{background:#a14c66}.sample-answer-action:active{background:#733147}
 .example-section .sample-note{font-size:.875rem;line-height:1.6;text-align:center;color:#ebd2da}
 @media(max-width:560px){.example-demo{padding:6px}.example-section .sample-card{padding:22px 18px;gap:22px;transform:rotate(-2deg)}.sample-answer{padding:15px}.example-section .sample-question{font-size:1.25rem}.example-section .sample-note{font-size:.875rem}}
+
+/* Native anchor navigation also draws attention to the platform choices. */
+#choose-platform{scroll-margin-block:30vh;outline:none}
+#choose-platform:target .platform{border-color:#d699aa;animation:platform-attention 3.2s ease-out}
+@keyframes platform-attention{0%,15%{box-shadow:0 0 0 0 #f5b4c600}35%,65%{box-shadow:0 0 0 3px #f5b4c685,0 0 26px #e77e9c40}100%{box-shadow:0 0 0 0 #f5b4c600}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#choose-platform:target .platform{animation:none;box-shadow:0 0 0 2px #f5b4c650}}
