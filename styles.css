@@ -46,3 +46,5 @@
 #choose-platform:target .platform{border-color:#d699aa;animation:platform-attention 3.2s ease-out}
 @keyframes platform-attention{0%,15%{box-shadow:0 0 0 0 #f5b4c600}35%,65%{box-shadow:0 0 0 3px #f5b4c685,0 0 26px #e77e9c40}100%{box-shadow:0 0 0 0 #f5b4c600}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#choose-platform:target .platform{animation:none;box-shadow:0 0 0 2px #f5b4c650}}
+
+.example-section .sample-note svg{width:16px;height:16px;flex:none}
