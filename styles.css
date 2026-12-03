@@ -184,12 +184,13 @@
 @media(max-width:800px){.audience-panel{grid-template-columns:1fr;gap:22px;padding-inline:20px}.audience-intro{position:relative}.audience-intro h2 br{display:none}.audience-intro h2{max-width:520px}.audience-intro p{margin-top:14px}.audience-thread{width:180px;height:58px;margin-top:12px}.audience-grid article:nth-child(2){margin-left:20px}.audience-grid article:nth-child(3){margin-left:40px}}
 @media(max-width:560px){.audience{padding-block:12px 26px}.audience-panel{padding:20px 0;gap:20px}.audience-intro h2{font-size:1.95rem;max-width:310px}.audience-grid{gap:12px}.audience-grid article{padding:18px}.audience-grid article:nth-child(2){margin-left:12px}.audience-grid article:nth-child(3){margin-left:24px}.audience-grid h3{font-size:1rem}.audience-thread{margin-top:8px;height:52px}.spice-invitation{padding-bottom:30px}}
 
-/* Give the personal question its own focus, without an enclosing panel. */
-.example-panel{display:flex;flex-direction:column;align-items:center;gap:28px;padding:0;border:0;border-radius:0;background:none}
-.example-copy{max-width:720px;text-align:center}
-.example-copy>p:not(.eyebrow){max-width:40rem;margin-inline:auto}
-.example-demo{width:100%;max-width:560px;padding:18px 16px 30px;margin:0}
+/* Pair the promise with its example, without an enclosing panel. */
+.example-panel{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);align-items:center;gap:40px;max-width:1000px;margin-inline:auto;padding:0;border:0;border-radius:0;background:none}
+.example-copy{max-width:420px;text-align:left}
+.example-copy>p:not(.eyebrow){max-width:25rem;margin-inline:0}
+.example-demo{width:100%;max-width:520px;justify-self:end;padding:18px 12px 30px;margin:0}
 .spice-pepper{transform:none}
+@media(max-width:800px){.example-panel{grid-template-columns:1fr;gap:24px}.example-copy{max-width:640px}.example-copy>p:not(.eyebrow){max-width:36rem}.example-demo{justify-self:center}}
 @media(max-width:560px){.example-panel{gap:20px}.example-copy{text-align:left}.example-demo{padding:12px 8px 24px}}
 
 /* One invitation from the mascot, with the pepper as its visual accent. */
