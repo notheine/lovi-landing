@@ -17,7 +17,7 @@
   <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
   <link rel="preload" href="/assets/lora-regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/manrope-regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=be108d5631e2">
+  <link rel="stylesheet" href="/styles.css?v=21a5699a398c">
   <script src="/legacy-links.js?v=189b5f68c664" defer></script>
 </head>
 <body>
@@ -75,7 +75,7 @@
       <h2 id="experiences-title">Наслаждение друг другом</h2>
       <div class="experience-grid">
         <article class="experience-card feeling-fun">
-          <div class="feeling-art fun-art" aria-hidden="true"><svg class="feeling-spark"><use href="#spark"/></svg><span class="banter banter-one">Это точно ты!</span><span class="banter banter-two">С чего это? 😄</span></div>
+          <div class="feeling-art fun-art" aria-hidden="true"><svg class="feeling-spark"><use href="#spark"/></svg><span class="banter banter-one">Это точно ты!</span><span class="banter banter-two">С чего это?</span></div>
           <div class="experience-copy"><h3>Дурачьтесь</h3><p>Проводите время друг с другом, удивляйтесь неожиданным ответам и шутите так, что потом достаточно одного взгляда... и снова смешно.</p></div>
         </article>
         <article class="experience-card feeling-open">
@@ -83,17 +83,23 @@
           <div class="experience-copy"><h3>Открывайтесь</h3><p>Отвечайте на вопросы, которые неловко задать первыми. Говорите о своих желаниях и узнайте, что действительно важно партнёру.</p></div>
         </article>
         <article class="experience-card feeling-desire">
-          <div class="feeling-art desire-art" aria-hidden="true"><svg class="desire-heart heart-one"><use href="#heart"/></svg><svg class="desire-heart heart-two"><use href="#heart"/></svg><span>Поближе?</span></div>
+          <div class="feeling-art desire-art" aria-hidden="true"><svg class="desire-heart heart-one"><use href="#heart"/></svg><svg class="desire-heart heart-two"><use href="#heart"/></svg></div>
           <div class="experience-copy"><h3>Желайте</h3><p>Пробуйте смелые действия, флиртуйте и устраивайте свидания, где вы почувствуете тот самый трепет, волнение и предвкушение...</p></div>
         </article>
       </div>
     </section>
     <section class="audience wrap section" id="for-you" aria-labelledby="audience-title">
-      <h2 id="audience-title">Для вас, если хочется…</h2>
-      <div class="audience-grid">
-        <article><svg aria-hidden="true"><use href="#heart"/></svg><h3>Стать ближе</h3><p>Лучше понимать друг друга, говорить о важном и чувствовать больше внимания.</p></article>
-        <article><svg aria-hidden="true"><use href="#spark"/></svg><h3>Добавить нового</h3><p>Когда вы давно вместе и хочется снова удивлять друг друга — играми, свиданиями и неожиданными затеями.</p></article>
-        <article><svg aria-hidden="true"><use href="#flame"/></svg><h3>Позволить себе больше</h3><p>Откровенно говорить о желаниях и пробовать то, на что раньше не решались.</p></article>
+      <div class="audience-panel">
+        <div class="audience-intro">
+          <h2 id="audience-title">Для вас,<br> если хочется…</h2>
+          <p>Неделю вместе или десять лет.</p>
+          <svg class="audience-thread" aria-hidden="true" viewBox="0 0 300 110"><path d="M4 83c41 0 74-65 112-65 26 0 48 19 48 42 0 33-39 44-39 16 0-24 38-57 73-57 31 0 33 30 10 43-21 12-41-7-28-22 16-19 47 43 115 43"/></svg>
+        </div>
+        <div class="audience-grid">
+          <article><h3>Стать ближе</h3><p>Говорить о важном и чувствовать больше внимания.</p></article>
+          <article><h3>Добавить нового</h3><p>Удивлять друг друга, даже когда вы давно вместе.</p></article>
+          <article><h3>Позволить себе больше</h3><p>Озвучить желания, которые пока оставляли при себе.</p></article>
+        </div>
       </div>
     </section>
     <section class="space-section wrap section" id="our-space" aria-labelledby="space-title">
@@ -119,7 +125,7 @@
               <div class="space-checklist"><span class="space-kind"><svg aria-hidden="true"><use href="#check-list"/></svg>Чек-лист</span><h3>Наши выходные</h3><ul><li class="checked"><svg aria-hidden="true"><use href="#check"/></svg>Забронировать домик</li><li><span class="mock-checkbox" aria-hidden="true"></span>Взять какао</li><li><span class="mock-checkbox" aria-hidden="true"></span>Скачать плейлист</li></ul></div>
             </div>
           </div>
-          <figure class="space-memory"><img src="/assets/space-paris.jpg" width="1000" height="665" loading="lazy" alt="Эйфелева башня на закате"><figcaption><span>Моменты</span><strong>Париж, май</strong><svg aria-hidden="true"><use href="#heart"/></svg></figcaption></figure>
+          <figure class="space-memory"><img src="/assets/space-seaside.jpg" width="900" height="600" loading="lazy" alt="Солнечный пляж у моря"><figcaption><span>Моменты</span><strong>Сбежали к морю</strong><svg aria-hidden="true"><use href="#heart"/></svg></figcaption></figure>
         </div>
       </div>
     </section>
@@ -138,14 +144,12 @@
         <div class="spice-copy">
           <p class="spice-label"><b>18+</b> Вопросы и действия</p>
           <h2 id="spice-title">А на что вы готовы вдвоём?</h2>
-          <p>В Lóvi есть отдельные подборки вопросов и действий <span class="spice-age">18+</span> — про фантазии, желания и ваши самые смелые «а давай попробуем».</p>
-          <p>Начните с лёгкого флирта или переходите к откровенному. Насколько далеко зайти — решаете вы оба.</p>
+          <p>Вопросы и действия про желания, фантазии и смелые «а давай попробуем». Насколько откровенно — решаете вы оба.</p>
           <a class="spice-action" href="#choose-platform">Добавить перца</a>
         </div>
         <div class="spice-invitation">
-          <svg class="spice-pepper" aria-hidden="true" viewBox="0 0 180 200"><defs><linearGradient id="pepper-shine" x1="60" y1="65" x2="145" y2="170" gradientUnits="userSpaceOnUse"><stop stop-color="#f6a58d"/><stop offset=".43" stop-color="#b94d67"/><stop offset="1" stop-color="#6d223d"/></linearGradient></defs><path d="M112 61c3-24 19-39 34-32" stroke="#c4bc8c" stroke-width="9"/><path d="M113 55c40 1 57 45 33 82-27 43-72 57-119 39 47-13 34-43 45-79 8-26 24-43 41-42Z" fill="url(#pepper-shine)" stroke="#ed9ca2" stroke-width="1.5"/><path d="M99 77c-14 14-16 32-19 48" stroke="#ffe0c8" stroke-opacity=".6" stroke-width="5"/></svg>
+          <svg class="spice-pepper" aria-hidden="true" viewBox="0 0 180 200"><defs><linearGradient id="pepper-shine" x1="75" y1="56" x2="137" y2="175" gradientUnits="userSpaceOnUse"><stop stop-color="#ffbd66"/><stop offset=".3" stop-color="#ff5738"/><stop offset=".68" stop-color="#e32636"/><stop offset="1" stop-color="#8f1236"/></linearGradient></defs><path d="M112 61c3-24 19-39 34-32" stroke="#84b55c" stroke-width="9"/><path d="M113 55c38-4 51 22 40 56-18 50-67 74-126 65 41-17 41-46 49-78 7-26 20-40 37-43Z" fill="url(#pepper-shine)" stroke="#ff8864" stroke-width="1.5"/><path d="M111 55c10-1 17 1 21 7-7 7-14 7-21 1-5 2-10 2-14-1 3-5 7-7 14-7Z" fill="#75a34e" stroke="none"/><path d="M98 78c-10 12-14 28-17 43" stroke="#fff0ca" stroke-opacity=".65" stroke-width="5"/></svg>
           <p>Готовы узнать о партнёре то, чего совсем не ожидали?</p>
-          <span>Любопытство — уже начало.</span>
         </div>
       </div>
     </section>
