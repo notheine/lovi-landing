@@ -156,10 +156,10 @@
 
 /* A quiet, asymmetric interlude between the illustrated product sections. */
 .audience{padding-block:28px 44px}
-.audience-panel{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:72px;padding:30px 38px;background:radial-gradient(ellipse at 12% 55%,#753f5226,transparent 62%)}
+.audience-panel{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:72px;padding:30px 38px;background:radial-gradient(ellipse 35% 65% at 25% 50%,#753f5226,transparent 70%)}
 .audience-intro{min-width:0}
 .audience-intro h2{font-size:clamp(2rem,3.5vw,3rem);text-wrap:balance}
-.audience-intro p{margin-top:20px;color:var(--muted);font-size:1rem;line-height:1.7}
+.audience-intro p{margin-top:20px;color:var(--muted);font-size:.875rem;line-height:1.65;max-width:28rem}
 .audience-thread{display:block;width:240px;max-width:90%;height:88px;margin-top:20px;stroke:#bd7f98;stroke-width:1.5;opacity:.75}
 .audience-grid{display:flex;flex-direction:column;gap:14px;position:relative;min-width:0}
 .audience-grid article{position:relative;padding:20px 24px;border:1px solid #97718138;border-radius:8px 24px 24px 24px;background:linear-gradient(110deg,#59344245,#2b202a30);min-width:0}
