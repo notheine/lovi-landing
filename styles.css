@@ -48,3 +48,87 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#choose-platform:target .platform{animation:none;box-shadow:0 0 0 2px #f5b4c650}}
 
 .example-section .sample-note svg{width:16px;height:16px;flex:none}
+
+/* Same resting stack as the app: a straight front, two offset cards. */
+.example-demo{padding:26px 18px 38px}
+.sample-deck{position:relative;isolation:isolate;width:100%;margin:auto}
+.sample-stack-layer{position:absolute;inset:0;border-radius:27px;border:1px solid #c0a2cc55;pointer-events:none;box-shadow:0 12px 24px #110e1826}
+.sample-stack-far{z-index:0;background:#363f62;transform:translateY(18px) rotate(3deg) scale(.94)}
+.sample-stack-near{z-index:1;background:#4f496c;transform:translateY(9px) rotate(-3deg) scale(.98)}
+.example-section .sample-card{z-index:2;transform:none;margin:0;max-width:none;background:linear-gradient(145deg,#655078,#58456c);border-color:#aa8fbb88}
+.example-section .sample-card::before{content:none}
+
+/* Each feeling has its own little scene, while the approved copy stays intact. */
+.experiences .experience-card{padding:0;overflow:hidden;border-color:#79535c55;display:flex;flex-direction:column}
+.experience-copy{padding:0 28px 30px;flex:1}
+.feeling-art{height:178px;position:relative;flex:none;isolation:isolate;margin-bottom:12px}
+.experiences .feeling-fun{background:linear-gradient(145deg,#553331,#302122)}
+.fun-art{background:radial-gradient(ellipse at 50% 20%,#ce836a30,transparent 75%)}
+.banter{position:absolute;padding:13px 18px;border-radius:20px;font:600 1.125rem/1.4 Manrope,sans-serif;box-shadow:0 8px 18px #20121220;white-space:nowrap}
+.banter-one{top:32px;left:26px;background:#eac6b5;color:#472b2b;transform:rotate(-7deg);border-bottom-left-radius:5px}
+.banter-two{right:24px;top:94px;color:#f8e5d8;background:#8a5147;transform:rotate(5deg);border-bottom-right-radius:5px}
+.feeling-spark{position:absolute;right:32px;top:25px;width:27px;height:27px;color:#e6b29a;transform:rotate(14deg)}
+.experiences .feeling-open{background:#d7c9db;border-color:#e9dded;color:#302338}
+.experiences .feeling-open .experience-copy>p{color:#59445e}
+.open-art{background:radial-gradient(ellipse at 45% 20%,#fff9ff88,transparent 75%)}
+.honest-note{position:absolute;left:35px;top:25px;width:195px;padding:21px 18px 32px;background:#f5eaf5;color:#503c59;font:400 1.35rem/1.3 Lora,serif;transform:rotate(-6deg);box-shadow:0 12px 20px #61486b14;border-radius:5px 22px 6px 5px}
+.honest-note svg{position:absolute;right:16px;bottom:10px;width:20px;height:20px;color:#9b647b}
+.listening-note{position:absolute;right:28px;top:108px;border-radius:16px 16px 4px 16px;padding:11px 17px;background:#735b82;color:#fff0fa;transform:rotate(4deg);font-size:1rem}
+.experiences .feeling-desire{background:linear-gradient(145deg,#652d44,#371d2c)}
+.desire-art{background:radial-gradient(ellipse at 50% 45%,#d6648838,transparent 70%)}
+.desire-heart{position:absolute;width:110px;height:110px;stroke-width:.9;filter:drop-shadow(0 0 12px #ed9ab955)}
+.heart-one{left:calc(50% - 95px);top:26px;color:#e99bb4;transform:rotate(-18deg)}
+.heart-two{left:calc(50% - 10px);top:28px;color:#edc2c8;transform:rotate(17deg)}
+.desire-art>span{position:absolute;top:83px;left:0;right:0;text-align:center;font:400 1.65rem/1.3 Lora,serif;color:#fff0eb;transform:rotate(-5deg);text-shadow:0 2px 10px #391b2b}
+
+/* One shared space: a wish, a plan in the chat, a moment to return to. */
+.space-panel{display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:58px;padding:56px;border:1px solid #66506466;border-radius:36px;background:radial-gradient(ellipse at 95% 65%,#63425924,transparent 65%),#231d27}
+.space-copy,.space-stage{min-width:0}
+.space-copy h2{max-width:440px;text-wrap:balance}
+.space-intro{font-size:1.0625rem;line-height:1.8;color:var(--muted);margin-top:24px;max-width:460px}
+.space-features{list-style:none;display:grid;gap:22px;margin:30px 0 0;padding:0}
+.space-features li{display:flex;align-items:flex-start;gap:16px}
+.space-features>li>svg{width:22px;height:22px;margin-top:2px;color:#e0a1b6}
+.space-features h3{font:600 1rem/1.5 Manrope,sans-serif;letter-spacing:0}
+.space-features p{font-size:1rem;line-height:1.65;color:var(--muted);margin-top:5px}
+.space-sync{display:flex;align-items:flex-start;gap:12px;margin-top:30px;padding-top:24px;border-top:1px solid #6d516052;font-size:1rem;line-height:1.7;color:#e5cbd7}
+.space-sync>svg{width:21px;height:21px;margin-top:4px}
+.space-action{display:inline-flex;align-items:center;justify-content:center;margin-top:24px;min-height:48px;padding:12px 22px;border:1px solid #a9657c;border-radius:16px;background:#713349;font-size:1rem;font-weight:600;text-align:center;transition:background .16s}
+.space-action:hover{background:#8b4057}
+.space-stage{display:flex;flex-direction:column;width:100%;max-width:480px;margin:auto}
+.space-chat{border:1px solid #8f6d805c;border-radius:26px;background:linear-gradient(#241b23a6,#241b23ba),url('/assets/space-dialogue.svg') center/cover;box-shadow:0 20px 50px #0d0a1140;overflow:hidden}
+.space-chat-header{display:flex;align-items:center;gap:12px;padding:18px 20px;border-bottom:1px solid #bd8fa525;background:#211a22d9}
+.space-avatars{display:flex;padding-right:7px}
+.space-avatars>svg{box-sizing:content-box;width:21px;height:21px;padding:9px;border-radius:50%;background:#694455;border:2px solid #291f29;color:#f4dbe4}
+.space-avatars>svg+svg{margin-left:-12px;background:#595175}
+.space-chat-header strong{display:block;font-size:1rem;font-weight:600;line-height:1.5}
+.space-chat-header div>span{display:block;color:#ccb5c1;font-size:.875rem;line-height:1.5}
+.space-chat-lock{margin-left:auto;width:17px;height:17px;color:#baa2b1}
+.space-chat-body{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:20px 20px 28px}
+.space-message{max-width:90%;padding:10px 14px;border-radius:18px 18px 18px 5px;background:#2c232cf0;border:1px solid #dab6c30d;font-size:.875rem;line-height:1.6;color:#f1e1e5}
+.space-message-mine{align-self:flex-end;border-radius:18px 18px 5px 18px;background:#542c3ae8}
+.space-wish{display:flex;align-self:stretch;gap:14px;padding:12px;border-radius:18px;background:#2b2330ed;border:1px solid #bf9bb323}
+.space-wish>img{width:90px;height:112px;flex:none;object-fit:cover;border-radius:11px}
+.space-wish>div{min-width:0;align-self:center}
+.space-kind{display:flex;align-items:center;gap:6px;color:#d2afc1;font-size:.875rem;line-height:1.5}
+.space-kind svg{width:15px;height:15px}
+.space-wish h3,.space-checklist h3{font:600 1rem/1.4 Manrope,sans-serif;letter-spacing:0;margin-top:6px}
+.space-wish p{font-size:.875rem;line-height:1.6;color:#d2bdcb;margin-top:6px}
+.space-checklist{width:92%;padding:15px 17px;border:1px solid #bd9bab20;border-radius:18px;background:#2b2230ed}
+.space-checklist ul{list-style:none;display:grid;gap:8px;padding:0;margin:12px 0 0}
+.space-checklist li{display:flex;align-items:center;gap:9px;font-size:.875rem;line-height:1.5}
+.mock-checkbox,.space-checklist li>svg{width:16px;height:16px;flex:none;border:1px solid #a68398;border-radius:5px}
+.space-checklist .checked{color:#c7b0c0}.space-checklist .checked>svg{background:#b8849d;border-color:#b8849d;color:#2c1c2a;stroke-width:2}
+.space-memory{position:relative;align-self:flex-end;width:188px;padding:8px;margin:-12px -7px 0 0;transform:rotate(5deg);border-radius:13px;background:#e4d5dd;box-shadow:0 12px 32px #0e091b40;color:#392c39}
+.space-memory>img{display:block;width:100%;height:100px;object-fit:cover;border-radius:7px}
+.space-memory figcaption{position:relative;padding:7px 28px 2px 3px}
+.space-memory figcaption>span{display:block;font-size:.8125rem;line-height:1.4;color:#685268}
+.space-memory figcaption>strong{display:block;font:600 .875rem/1.5 Manrope,sans-serif}
+.space-memory figcaption>svg{position:absolute;right:2px;bottom:7px;width:21px;height:21px;color:#95536b}
+@media(max-width:1100px){.space-panel{padding:38px;gap:36px}.experience-copy{padding-inline:24px}.banter{font-size:1rem}.banter-one{left:18px}.banter-two{right:16px}.honest-note{left:22px;width:175px}.listening-note{right:20px}}
+@media(max-width:800px){.space-panel{grid-template-columns:1fr;gap:42px}.space-copy h2,.space-intro{max-width:580px}.space-stage{max-width:460px}.feeling-art{height:158px}.experience-copy{padding:0 28px 28px}.experience-grid{gap:20px}.experience-card .feeling-art{margin-bottom:8px}.banter-one{left:calc(50% - 130px);top:22px}.banter-two{right:calc(50% - 130px);top:80px}.honest-note{left:calc(50% - 120px);top:17px}.listening-note{right:calc(50% - 120px);top:93px}.feeling-spark{right:calc(50% - 145px);top:20px}.desire-heart{top:12px}.desire-art>span{top:70px}}
+@media(max-width:560px){.example-demo{padding:20px 10px 32px}.experience-copy{padding:0 24px 26px}.space-panel{padding:28px 20px 34px;border-radius:28px;gap:34px}.space-intro{font-size:1rem;margin-top:20px}.space-features{gap:20px;margin-top:26px}.space-features li{gap:12px}.space-sync{margin-top:26px;padding-top:22px}.space-action{width:100%;padding-inline:12px}.space-chat-header{padding:15px 14px;gap:9px}.space-chat-body{padding:16px 12px 24px;gap:10px}.space-wish{gap:10px;padding:10px}.space-wish>img{width:70px;height:112px}.space-wish h3{font-size:.9375rem}.space-wish p{font-size:.875rem}.space-checklist{width:96%;padding:14px}.space-memory{width:166px;margin-right:0}.space-memory>img{height:88px}.space-avatars>svg{padding:7px;width:19px;height:19px}.space-chat-header strong{font-size:.9375rem}}
+@media(max-width:350px){.example-demo{padding-inline:6px}.space-panel{padding-inline:14px}.space-chat-header{padding-inline:10px}.space-chat-body{padding-inline:10px}.space-avatars{display:none}.space-wish{flex-direction:column}.space-wish>img{width:100%;height:105px}.space-wish>div{align-self:stretch}.space-message{max-width:100%}.space-checklist{width:100%}.banter{padding:12px 15px;font-size:.9375rem}.banter-one{left:20px}.banter-two{right:20px}.feeling-spark{right:20px}}
+
+/* On mobile, show the space itself before the supporting feature list. */
+@media(max-width:800px){.space-panel{display:flex;flex-direction:column;align-items:stretch;gap:28px}.space-copy{display:contents}.space-copy h2{order:0}.space-intro{order:1;margin-top:0}.space-stage{order:2}.space-features{order:3;margin-top:0}.space-sync{order:4;margin-top:0}.space-action{order:5;margin-top:0;align-self:flex-start}}

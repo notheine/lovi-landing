@@ -17,7 +17,7 @@
   <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
   <link rel="preload" href="/assets/lora-regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/manrope-regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=f072cbe51c14">
+  <link rel="stylesheet" href="/styles.css?v=2321f4dc94be">
   <script src="/legacy-links.js?v=189b5f68c664" defer></script>
 </head>
 <body>
@@ -55,6 +55,9 @@
       <div class="example-panel">
         <div class="example-copy"><h2 id="example-title">Неожиданные открытия <span>друг о друге</span></h2><p>Посмотрите на вашу общую историю глазами партнёра. И вспомните, почему вам хочется быть именно друг с другом.</p></div>
         <div class="example-demo">
+          <div class="sample-deck">
+          <div class="sample-stack-layer sample-stack-far" aria-hidden="true"></div>
+          <div class="sample-stack-layer sample-stack-near" aria-hidden="true"></div>
           <div class="sample-card">
             <span><svg aria-hidden="true"><use href="#chat"/></svg>Вопрос для двоих</span>
             <p class="sample-question">Что тебе больше всего запомнилось из нашей поездки в Париж в мае?</p>
@@ -64,15 +67,52 @@
             </div>
             <span class="sample-note"><svg aria-hidden="true"><use href="#lock"/></svg><span>Ответы откроются, когда вы напишите оба.</span></span>
           </div>
+          </div>
         </div>
       </div>
     </section>
     <section class="experiences wrap section" aria-labelledby="experiences-title">
       <h2 id="experiences-title">Наслаждение друг другом</h2>
       <div class="experience-grid">
-        <article class="experience-card"><svg class="feature-icon" aria-hidden="true"><use href="#spark"/></svg><h3>Дурачьтесь</h3><p>Проводите время друг с другом, удивляйтесь неожиданным ответам и шутите так, что потом достаточно одного взгляда... и снова смешно.</p></article>
-        <article class="experience-card"><svg class="feature-icon" aria-hidden="true"><use href="#heart"/></svg><h3>Открывайтесь</h3><p>Отвечайте на вопросы, которые неловко задать первыми. Говорите о своих желаниях и узнайте, что действительно важно партнёру.</p></article>
-        <article class="experience-card"><svg class="feature-icon" aria-hidden="true"><use href="#moon"/></svg><h3>Желайте</h3><p>Пробуйте смелые действия, флиртуйте и устраивайте свидания, где вы почувствуете то самое волнение, когда хочется придвинуться поближе.</p></article>
+        <article class="experience-card feeling-fun">
+          <div class="feeling-art fun-art" aria-hidden="true"><svg class="feeling-spark"><use href="#spark"/></svg><span class="banter banter-one">Это точно ты!</span><span class="banter banter-two">С чего это? 😄</span></div>
+          <div class="experience-copy"><h3>Дурачьтесь</h3><p>Проводите время друг с другом, удивляйтесь неожиданным ответам и шутите так, что потом достаточно одного взгляда... и снова смешно.</p></div>
+        </article>
+        <article class="experience-card feeling-open">
+          <div class="feeling-art open-art" aria-hidden="true"><span class="honest-note">Мне хочется…<svg><use href="#heart"/></svg></span><span class="listening-note">Расскажи</span></div>
+          <div class="experience-copy"><h3>Открывайтесь</h3><p>Отвечайте на вопросы, которые неловко задать первыми. Говорите о своих желаниях и узнайте, что действительно важно партнёру.</p></div>
+        </article>
+        <article class="experience-card feeling-desire">
+          <div class="feeling-art desire-art" aria-hidden="true"><svg class="desire-heart heart-one"><use href="#heart"/></svg><svg class="desire-heart heart-two"><use href="#heart"/></svg><span>Поближе?</span></div>
+          <div class="experience-copy"><h3>Желайте</h3><p>Пробуйте смелые действия, флиртуйте и устраивайте свидания, где вы почувствуете то самое волнение, когда хочется придвинуться поближе.</p></div>
+        </article>
+      </div>
+    </section>
+    <section class="space-section wrap section" id="our-space" aria-labelledby="space-title">
+      <div class="space-panel">
+        <div class="space-copy">
+          <h2 id="space-title">Пространство для вас двоих</h2>
+          <p class="space-intro">Переписываться, мечтать, строить планы и сохранять то, что не хочется забыть. Всё ваше — в одном месте.</p>
+          <ul class="space-features">
+            <li><svg aria-hidden="true"><use href="#heart"/></svg><div><h3>Ваши желания</h3><p>Места, вещи и впечатления, которые хочется разделить.</p></div></li>
+            <li><svg aria-hidden="true"><use href="#check-list"/></svg><div><h3>Заметки и чек-листы</h3><p>Идеи, планы на выходные и списки, которые доступны вам обоим.</p></div></li>
+            <li><svg aria-hidden="true"><use href="#photo"/></svg><div><h3>Моменты и ваша история</h3><p>Фото из переписки собираются в «Моментах». Возвращайтесь к ним вместе.</p></div></li>
+          </ul>
+          <p class="space-sync"><svg aria-hidden="true"><use href="#chat"/></svg><span>Сохраните общую заметку или желание — карточка сразу появится в чате у вас обоих.</span></p>
+          <a class="space-action" href="#choose-platform">Открыть наше пространство</a>
+        </div>
+        <div class="space-stage" role="group" aria-label="Пример: желание и чек-лист в общем чате, фото в Моментах">
+          <div class="space-chat">
+            <div class="space-chat-header"><span class="space-avatars" aria-hidden="true"><svg><use href="#person"/></svg><svg><use href="#person"/></svg></span><div><strong>Наш диалог</strong><span>Только вы двое</span></div><svg class="space-chat-lock" aria-hidden="true"><use href="#lock"/></svg></div>
+            <div class="space-chat-body">
+              <p class="space-message">Смотри, что нашлось на выходные</p>
+              <div class="space-wish"><img src="/assets/space-cabin.jpg" width="900" height="600" loading="lazy" alt="Домик среди высоких деревьев"><div><span class="space-kind"><svg aria-hidden="true"><use href="#heart"/></svg>Желание</span><h3>В домик в лесу</h3><p>На целые выходные. С какао и тобой.</p></div></div>
+              <p class="space-message space-message-mine">Хочу. Давай всё запишем?</p>
+              <div class="space-checklist"><span class="space-kind"><svg aria-hidden="true"><use href="#check-list"/></svg>Чек-лист</span><h3>Наши выходные</h3><ul><li class="checked"><svg aria-hidden="true"><use href="#check"/></svg>Забронировать домик</li><li><span class="mock-checkbox" aria-hidden="true"></span>Взять какао</li><li><span class="mock-checkbox" aria-hidden="true"></span>Скачать плейлист</li></ul></div>
+            </div>
+          </div>
+          <figure class="space-memory"><img src="/assets/space-paris.jpg" width="1000" height="665" loading="lazy" alt="Эйфелева башня на закате"><figcaption><span>Моменты</span><strong>Париж, май</strong><svg aria-hidden="true"><use href="#heart"/></svg></figcaption></figure>
+        </div>
       </div>
     </section>
     <section class="telegram-section wrap section" id="telegram-chat" aria-labelledby="telegram-title">
@@ -105,6 +145,9 @@
     <symbol id="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
     <symbol id="spark" viewBox="0 0 24 24"><path d="m12 2 2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6L12 2Z"/></symbol>
     <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3m-4 5v2"/></symbol>
+    <symbol id="check-list" viewBox="0 0 24 24"><path d="m3 6 1.5 1.5L7 4m3 2h11M3 12l1.5 1.5L7 10m3 2h11M3 18l1.5 1.5L7 16m3 2h11"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8" cy="8" r="1.5"/><path d="m3 17 5-5 4 4 4-6 5 7"/></symbol>
     <symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7" r="4"/><path d="M4 22v-3a8 8 0 0 1 16 0v3"/></symbol>
   </defs></svg>
 </body>
