@@ -191,3 +191,12 @@
 .example-demo{width:100%;max-width:560px;padding:18px 16px 30px;margin:0}
 .spice-pepper{transform:none}
 @media(max-width:560px){.example-panel{gap:20px}.example-copy{text-align:left}.example-demo{padding:12px 8px 24px}}
+
+/* One invitation from the mascot, with the pepper as its visual accent. */
+.spice-panel{grid-template-columns:minmax(0,1fr) 160px;gap:40px;padding:40px 48px}
+.spice-copy h2{max-width:720px}
+.spice-copy>p:not(.spice-label){max-width:620px}
+.spice-invitation{display:flex;align-items:center;justify-content:center;align-self:center;padding:0;border:0;border-radius:0;background:none;transform:none;box-shadow:none;width:auto;max-width:none;margin:0}
+.spice-pepper{position:static;width:150px;height:190px;transform:none}
+@media(max-width:800px){.spice-panel{grid-template-columns:minmax(0,1fr) 120px;gap:24px;padding:34px}.spice-pepper{width:120px;height:150px}}
+@media(max-width:560px){.spice-panel{display:block;padding:28px 24px}.spice-label{max-width:calc(100% - 72px);margin-bottom:20px}.spice-invitation{position:absolute;top:18px;right:20px}.spice-pepper{width:60px;height:76px}}
