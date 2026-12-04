@@ -220,3 +220,17 @@
 .telegram-panel .text-link:hover{background:#42637e;color:#fff}
 @media(max-width:800px){.telegram-panel{grid-template-columns:1fr;gap:24px;padding:32px}}
 @media(max-width:560px){.telegram-panel{padding:28px 24px;border-radius:28px}.telegram-panel h2{font-size:1.75rem}.telegram-label{gap:12px;margin-bottom:20px}.telegram-panel .text-link{justify-content:center;width:100%}}
+
+/* A real Dark 1 topic, with only its two explicit words softened. */
+.spice-panel{grid-template-columns:minmax(0,1.15fr) minmax(260px,.85fr);gap:32px}
+.spice-invitation{position:relative;top:auto;right:auto;align-self:center;text-align:left}
+.spice-question{display:flex;flex-direction:column;align-items:flex-start;width:100%;max-width:340px;min-height:246px;padding:22px 24px;border:1px solid #d497ad70;border-radius:23px 23px 6px 23px;background:radial-gradient(ellipse at 100% 0,#bd56792b,transparent 65%),linear-gradient(145deg,#402432,#251c28);box-shadow:0 12px 28px #160c1d33}
+.spice-question-top{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:36px;color:#d5a7b9;font:600 .75rem/1.4 Manrope,sans-serif;letter-spacing:.035em}
+.spice-question .spice-pepper{position:static;width:38px;height:48px;flex:none;transform:none;filter:drop-shadow(0 4px 7px #ef472e33)}
+.spice-question-text{margin:22px 0 24px;color:#f8e8ee;font:500 1.375rem/1.5 Manrope,sans-serif;letter-spacing:-.025em}
+.spice-redacted{display:inline-block;white-space:nowrap;filter:blur(2.2px);opacity:.86;color:#efc0d0;user-select:none;-webkit-user-select:none}
+.spice-last-word{white-space:nowrap}
+.spice-question-age{display:inline-flex;align-items:center;min-height:25px;margin-top:auto;padding:2px 6px;border:1px solid #c78a9c80;border-radius:6px;color:#efcbd7;font:600 .6875rem/1.4 Manrope,sans-serif}
+@media(max-width:800px){.spice-panel{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding:28px}.spice-copy{display:contents}.spice-label{order:0;max-width:none;margin:0}.spice-copy h2{order:1}.spice-copy>p:not(.spice-label){order:2;margin:0}.spice-invitation{order:3;position:static;align-self:center;width:100%;max-width:420px}.spice-question{max-width:none;min-height:220px}.spice-action{order:4;align-self:flex-start;margin:0}.spice-question-text{margin-top:18px}}
+@media(max-width:560px){.spice-panel{padding:28px 24px}.spice-question{padding:20px;border-radius:21px 21px 6px 21px}.spice-question-text{font-size:1.375rem}.spice-action{width:100%}}
+@media(max-width:350px){.spice-question{padding:18px}.spice-question-text{font-size:1.25rem}}
