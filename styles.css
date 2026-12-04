@@ -206,9 +206,9 @@
 /* The phone follows the height of the copy instead of stretching the section. */
 .space-panel{grid-template-columns:1.1fr .9fr}
 .space-stage{position:relative;align-self:stretch;display:block;max-width:none;min-height:0}
-.space-app-screen{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);width:auto;height:100%;aspect-ratio:390/844;max-width:100%;border:5px solid #392b35;outline:1px solid #ba8d9f80;border-radius:30px;box-shadow:0 20px 48px #0d0a1159,0 0 30px #a85d7612}
+.space-app-screen{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);width:auto;height:100%;aspect-ratio:390/700;max-width:100%;border:5px solid #392b35;outline:1px solid #ba8d9f80;border-radius:30px;box-shadow:0 20px 48px #0d0a1159,0 0 30px #a85d7612}
 .space-app-screen img{width:100%;height:100%;object-fit:cover}
-@media(max-width:1000px){.space-panel{display:flex;flex-direction:column;align-items:stretch;gap:28px}.space-copy{display:contents}.space-copy h2{order:0}.space-intro{order:1;margin-top:0}.space-stage{order:2;align-self:center;width:min(100%,320px);height:auto;aspect-ratio:390/844;margin:0 auto}.space-features{order:3;margin-top:0}.space-bottom{display:contents}.space-action{order:4;margin-top:0;align-self:flex-start}}
+@media(max-width:1000px){.space-panel{display:flex;flex-direction:column;align-items:stretch;gap:28px}.space-copy{display:contents}.space-copy h2{order:0}.space-intro{order:1;margin-top:0}.space-stage{order:2;align-self:center;width:min(100%,320px);height:auto;aspect-ratio:390/700;margin:0 auto}.space-features{order:3;margin-top:0}.space-bottom{display:contents}.space-action{order:4;margin-top:0;align-self:flex-start}}
 
 /* Telegram is a calm, recognizable continuation of the shared space. */
 .telegram-panel{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px;padding:40px 48px;border:1px solid #65748a66;border-radius:32px;background:radial-gradient(ellipse at 100% 0,#4b6f8a26,transparent 65%),linear-gradient(120deg,#252632,#211e28)}
