@@ -201,3 +201,22 @@
 .spice-pepper{position:static;width:150px;height:190px;transform:none}
 @media(max-width:800px){.spice-panel{grid-template-columns:minmax(0,1fr) 120px;gap:24px;padding:34px}.spice-pepper{width:120px;height:150px}}
 @media(max-width:560px){.spice-panel{display:block;padding:28px 24px}.spice-label{max-width:calc(100% - 72px);margin-bottom:20px}.spice-invitation{position:absolute;top:18px;right:20px}.spice-pepper{width:60px;height:76px}}
+
+/* The phone follows the height of the copy instead of stretching the section. */
+.space-panel{grid-template-columns:1.1fr .9fr}
+.space-stage{position:relative;align-self:stretch;display:block;max-width:none;min-height:0}
+.space-app-screen{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);width:auto;height:100%;aspect-ratio:390/844;max-width:100%;border:5px solid #392b35;outline:1px solid #ba8d9f80;border-radius:30px;box-shadow:0 20px 48px #0d0a1159,0 0 30px #a85d7612}
+.space-app-screen a{height:100%}
+.space-app-screen img{width:100%;height:100%;object-fit:cover}
+@media(max-width:1000px){.space-panel{display:flex;flex-direction:column;align-items:stretch;gap:28px}.space-copy{display:contents}.space-copy h2{order:0}.space-intro{order:1;margin-top:0}.space-stage{order:2;align-self:center;width:min(100%,320px);height:auto;aspect-ratio:390/844;margin:0 auto}.space-features{order:3;margin-top:0}.space-bottom{display:contents}.space-action{order:4;margin-top:0;align-self:flex-start}}
+
+/* Telegram is a calm, recognizable continuation of the shared space. */
+.telegram-panel{grid-template-columns:1.05fr .95fr;align-items:center;gap:56px;padding:40px 48px;border:1px solid #65748a66;border-radius:32px;background:radial-gradient(ellipse at 100% 0,#4b6f8a26,transparent 65%),linear-gradient(120deg,#252632,#211e28)}
+.telegram-label{display:flex;align-items:center;gap:14px;margin-bottom:22px}
+.telegram-label .eyebrow{margin:0;color:#c9d6e4}
+.telegram-mark{display:grid;place-items:center;width:44px;height:44px;flex:none;border:1px solid #86afcf40;border-radius:15px;background:#42688359;color:#bce1fb}
+.telegram-mark svg{width:24px;height:24px}
+.telegram-panel .text-link{min-height:48px;margin-top:24px;padding:12px 20px;border:1px solid #83a4bd70;border-radius:14px;background:#344e65;color:#edf7ff;font-weight:600;transition:background .16s}
+.telegram-panel .text-link:hover{background:#42637e;color:#fff}
+@media(max-width:800px){.telegram-panel{grid-template-columns:1fr;gap:24px;padding:32px}}
+@media(max-width:560px){.telegram-panel{padding:28px 24px;border-radius:28px}.telegram-panel h2{font-size:1.75rem}.telegram-label{gap:12px;margin-bottom:20px}.telegram-panel .text-link{justify-content:center;width:100%}}
