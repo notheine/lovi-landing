@@ -160,7 +160,6 @@
 .space-stage{margin-block:0}
 .experiences-intro{margin-top:16px;color:var(--muted);font-size:.9375rem;line-height:1.7}
 .space-app-screen{margin:0;border:1px solid #8f6d805c;border-radius:26px;background:#191216;overflow:hidden;box-shadow:0 20px 50px #0d0a1140}
-.space-app-screen a{display:block}
 .space-app-screen img{display:block;width:100%;height:auto}
 .space-bottom{margin-top:24px}
 .space-bottom .space-action{margin-top:0}
@@ -194,19 +193,20 @@
 @media(max-width:560px){.example-panel{gap:20px}.example-copy{text-align:left}.example-demo{padding:12px 8px 24px}}
 
 /* One invitation from the mascot, with the pepper as its visual accent. */
-.spice-panel{grid-template-columns:minmax(0,1fr) 160px;gap:40px;padding:40px 48px}
+.spice-panel{max-width:920px;margin-inline:auto;grid-template-columns:minmax(0,1fr) 104px;gap:28px;padding:32px 40px;border-radius:30px}
+.spice-label{margin-bottom:16px}
 .spice-copy h2{max-width:720px}
-.spice-copy>p:not(.spice-label){max-width:620px}
+.spice-copy>p:not(.spice-label){max-width:620px;margin-top:16px;line-height:1.65}
+.spice-action{margin-top:20px}
 .spice-invitation{display:flex;align-items:center;justify-content:center;align-self:center;padding:0;border:0;border-radius:0;background:none;transform:none;box-shadow:none;width:auto;max-width:none;margin:0}
-.spice-pepper{position:static;width:150px;height:190px;transform:none}
-@media(max-width:800px){.spice-panel{grid-template-columns:minmax(0,1fr) 120px;gap:24px;padding:34px}.spice-pepper{width:120px;height:150px}}
+.spice-pepper{position:static;width:104px;height:132px;transform:none}
+@media(max-width:800px){.spice-panel{grid-template-columns:minmax(0,1fr) 80px;gap:24px;padding:28px}.spice-pepper{width:80px;height:100px}}
 @media(max-width:560px){.spice-panel{display:block;padding:28px 24px}.spice-label{max-width:calc(100% - 72px);margin-bottom:20px}.spice-invitation{position:absolute;top:18px;right:20px}.spice-pepper{width:60px;height:76px}}
 
 /* The phone follows the height of the copy instead of stretching the section. */
 .space-panel{grid-template-columns:1.1fr .9fr}
 .space-stage{position:relative;align-self:stretch;display:block;max-width:none;min-height:0}
 .space-app-screen{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);width:auto;height:100%;aspect-ratio:390/844;max-width:100%;border:5px solid #392b35;outline:1px solid #ba8d9f80;border-radius:30px;box-shadow:0 20px 48px #0d0a1159,0 0 30px #a85d7612}
-.space-app-screen a{height:100%}
 .space-app-screen img{width:100%;height:100%;object-fit:cover}
 @media(max-width:1000px){.space-panel{display:flex;flex-direction:column;align-items:stretch;gap:28px}.space-copy{display:contents}.space-copy h2{order:0}.space-intro{order:1;margin-top:0}.space-stage{order:2;align-self:center;width:min(100%,320px);height:auto;aspect-ratio:390/844;margin:0 auto}.space-features{order:3;margin-top:0}.space-bottom{display:contents}.space-action{order:4;margin-top:0;align-self:flex-start}}
 
