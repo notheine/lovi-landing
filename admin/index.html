@@ -17,7 +17,7 @@
   <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
   <link rel="preload" href="/assets/lora-regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/manrope-regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=90bad3eb65d5">
+  <link rel="stylesheet" href="/styles.css?v=143c89a9734e">
   <script src="/legacy-links.js?v=189b5f68c664" defer></script>
 </head>
 <body>
@@ -48,6 +48,56 @@
         </div>
         <img class="mascot" src="/assets/heart.png" width="512" height="512" alt="" fetchpriority="high">
         <svg class="hero-thread" aria-hidden="true" viewBox="0 0 680 160" fill="none"><path d="M-60 130C70 30 160 55 296 58M740 130C610 30 520 55 384 58" stroke="url(#thread-light)" stroke-width="1.4"/><defs><linearGradient id="thread-light"><stop stop-color="#b3556d" stop-opacity="0"/><stop offset=".46" stop-color="#c0798b"/><stop offset=".54" stop-color="#e8b6b8"/><stop offset="1" stop-color="#b3556d" stop-opacity="0"/></linearGradient></defs></svg>
+      </div>
+    </section>
+
+    <section class="helper-story wrap section" aria-labelledby="helper-action-title">
+      <h2 class="helper-action-heading" id="helper-action-title"><img class="helper-lavi" src="/assets/helper-lavi.webp" width="62" height="62" loading="lazy" alt="">Ла́ви помогает сказать важное</h2>
+      <div class="helper-scene">
+        <div class="helper-activity-example">
+          <p class="helper-activity-meta">Действие</p>
+          <div class="helper-deck helper-deck-attention">
+            <article class="helper-activity-card helper-attention-card">
+              <p class="helper-activity-text">Вспомни, когда ты подумал: «Как же мне с ней повезло». Напиши об этом Эвелине.</p>
+              <p class="helper-private-hint"><svg class="helper-icon" aria-hidden="true"><use href="#lock"/></svg>Эвелина не узнает, что это было задание.</p>
+            </article>
+          </div>
+        </div>
+        <svg class="helper-connection" aria-hidden="true"><use href="#helper-arrow"/></svg>
+        <div class="helper-dialogue" role="group" aria-label="Фрагмент диалога Игоря и Эвелины">
+          <div class="helper-chat-identity" aria-label="Эвелина, на подъёме. Игорь, нормальное настроение.">
+            <div class="helper-partner-pill"><img src="/assets/helper-evelina.jpg" width="44" height="44" loading="lazy" alt="Эвелина"><div><strong>Эвелина</strong><span>🤩 На подъёме</span></div><svg class="helper-icon helper-tiny" aria-hidden="true"><use href="#helper-down"/></svg></div>
+            <div class="helper-own-avatar"><img src="/assets/helper-igor.jpg" width="44" height="44" loading="lazy" alt="Игорь"><span aria-hidden="true">🙂</span></div>
+          </div>
+          <div class="helper-messages">
+            <div class="helper-message helper-outgoing" aria-label="Игорь, 20:14"><p>Вспомнил тот провал по работе, когда ты приехала с пиццей поддержать... Ты обняла  меня и мне сразу стало легче. Я толком спасибо не сказал. Очень люблю тебя. Хоть и редко говорил об этом<span class="helper-time-reserve" aria-hidden="true">　　20:14</span></p><time>20:14</time></div>
+            <div class="helper-message helper-incoming" aria-label="Эвелина, 20:15"><p>Ого… Ты давно мне такого не говорил. Перечитала два раза ❤️<span class="helper-time-reserve" aria-hidden="true">　　20:15</span></p><time>20:15</time></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="helper-story helper-context-story wrap section" aria-labelledby="helper-question-title">
+      <h2 id="helper-question-title">Ла́ви придумает уникальные вопросы, раскрывающие ваши отношения</h2>
+      <div class="helper-scene helper-context-scene">
+        <div class="helper-shared-excerpts" role="group" aria-label="Общие желание и заметка">
+          <article class="helper-shared-message helper-shared-wish" aria-label="Желание Эвелины">
+            <span class="helper-entry-media helper-wish-media"><img src="/assets/helper-red-bag.jpg" width="56" height="56" loading="lazy" alt="Красная сумочка Balenciaga"></span>
+            <div class="helper-entry-copy"><h3>Сумочка Balenciaga</h3><p>Эвелина хочет это<span class="helper-time-reserve" aria-hidden="true">　10:04</span></p><time>10:04</time></div>
+          </article>
+          <article class="helper-shared-message helper-shared-note" aria-label="Общая заметка Игоря">
+            <span class="helper-entry-media"><svg class="helper-icon" aria-hidden="true"><use href="#helper-note"/></svg></span>
+            <div class="helper-entry-copy"><h3>Выходные в Милане</h3><p>План: найти билеты, забронировать бутик-отель...<span class="helper-time-reserve" aria-hidden="true">　10:06</span></p><time>10:06</time></div>
+          </article>
+        </div>
+        <svg class="helper-connection" aria-hidden="true"><use href="#helper-arrow"/></svg>
+        <div class="helper-activity-example">
+          <p class="helper-activity-meta">Вопрос · Создано для вас</p>
+          <div class="helper-deck helper-deck-discover">
+            <article class="helper-activity-card helper-question-card">
+              <p class="helper-activity-text">Представь: мы в Милане, Balenciaga у тебя на плече. Куда пойдём этим вечером выгуливать сумочку?</p>
+            </article>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -103,20 +153,15 @@
       </div>
     </section>
     <section class="space-section wrap section" id="our-space" aria-labelledby="space-title">
-      <div class="space-panel">
+      <div class="space-panel space-compact">
         <div class="space-copy">
           <h2 id="space-title">Пространство для вас двоих</h2>
-          <p class="space-intro">Переписывайтесь, мечтайте, стройте планы и сохраняйте важное – всё это в одном месте. Общие заметки и желания сразу появляются в вашем чате.</p>
           <ul class="space-features">
             <li><svg aria-hidden="true"><use href="#heart"/></svg><div><h3>Делитесь желаниями</h3><p>Места, вещи и впечатления — всё, о чём вы мечтаете.</p></div></li>
             <li><svg aria-hidden="true"><use href="#check-list"/></svg><div><h3>Сохраняйте заметки и чек-листы</h3><p>Идеи, планы на выходные и списки — под рукой у вас обоих.</p></div></li>
             <li><svg aria-hidden="true"><use href="#photo"/></svg><div><h3>История ваших отношений</h3><p>Фото, ответы и совместные занятия — в «Моментах». Листайте и вспоминайте, как вам было хорошо вместе.</p></div></li>
           </ul>
           <div class="space-bottom"><a class="space-action" href="#choose-platform">Открыть наше пространство</a></div>
-        </div>
-        <div class="space-stage" role="group" aria-label="Пример диалога в приложении Ла́ви">
-          <figure class="space-app-screen"><img src="/assets/app-dialogue-days.jpg" width="1170" height="2790" loading="lazy" alt="Экран Ла́ви: переписка Игоря и Эвелины за три дня, желание, планы и вопрос с ответом; Ла́ви слева снизу"></figure>
-
         </div>
       </div>
     </section>
@@ -153,6 +198,9 @@
   </main>
   <footer class="footer wrap"><a class="brand" href="/"><img src="/assets/mark.svg" alt="" width="28" height="28"><span>Lóvi Moments</span></a><p>Удовольствие быть вместе</p><a href="mailto:app.lovi.mo@gmail.com">Связаться с нами</a></footer>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="helper-arrow" viewBox="0 0 40 24"><path d="M2 12h34M28 4l8 8-8 8"/></symbol>
+    <symbol id="helper-note" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9Zm0 0v6h6M8 13h8M8 17h6"/></symbol>
+    <symbol id="helper-down" viewBox="0 0 12 12"><path d="m3 4 3 3 3-3"/></symbol>
     <symbol id="android" viewBox="0 0 24 24"><path d="m7 3-2-2m12 2 2-2M4 10a8 8 0 0 1 16 0v8H4Zm0 3H1m22 0h-3M8 18v5m8-5v5"/><path d="M8 7h.01M16 7h.01" stroke-width="2.5"/></symbol>
     <symbol id="phone" viewBox="0 0 24 24"><rect x="5" y="1" width="14" height="22" rx="3"/><path d="M10 4h4m-3 16h2"/></symbol>
     <symbol id="web" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="15" rx="3"/><path d="M2 8h20M8 22h8m-4-4v4M6 5.5h.01M9 5.5h.01"/></symbol>
