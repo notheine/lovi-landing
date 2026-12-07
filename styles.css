@@ -229,6 +229,10 @@
 .spice-question .spice-pepper{position:static;width:38px;height:48px;flex:none;transform:none;filter:drop-shadow(0 4px 7px #ef472e33)}
 .spice-question-text{margin:22px 0 24px;color:#f8e8ee;font:500 1.375rem/1.5 Manrope,sans-serif;letter-spacing:-.025em}
 .spice-last-word{white-space:nowrap}
+.censored-token,.hero-card-fan .censored-token{display:inline-flex;align-items:baseline;gap:0;font:inherit;letter-spacing:inherit;text-transform:none;white-space:nowrap}
+.censored-token>.censored-fragment{display:inline;font:inherit;letter-spacing:inherit;text-transform:none}
+.censored-token>.censored-gap{display:inline-block;flex:none;width:1.15em;height:.56em;background:currentColor;mask:url('/assets/mask-wide.svg') center/contain no-repeat;-webkit-mask:url('/assets/mask-wide.svg') center/contain no-repeat;font:inherit;letter-spacing:0}
+.censored-token>.censored-gap-short{width:.77em;mask-image:url('/assets/mask-short.svg');-webkit-mask-image:url('/assets/mask-short.svg')}
 .spice-question-age{display:inline-flex;align-items:center;min-height:25px;margin-top:auto;padding:2px 6px;border:1px solid #c78a9c80;border-radius:6px;color:#efcbd7;font:600 .6875rem/1.4 Manrope,sans-serif}
 @media(max-width:800px){.spice-panel{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding:28px}.spice-copy{display:contents}.spice-label{order:0;max-width:none;margin:0}.spice-copy h2{order:1}.spice-copy>p:not(.spice-label){order:2;margin:0}.spice-invitation{order:3;position:static;align-self:center;width:100%;max-width:420px}.spice-question{max-width:none;min-height:220px}.spice-action{order:4;align-self:flex-start;margin:0}.spice-question-text{margin-top:18px}}
 @media(max-width:560px){.spice-panel{padding:28px 24px}.spice-question{padding:20px;border-radius:21px 21px 6px 21px}.spice-question-text{font-size:1.375rem}.spice-action{width:100%}}
@@ -257,7 +261,9 @@
 .helper-private-hint .helper-icon{width:14px;height:14px;margin-top:1px}
 .helper-deck-discover::before{background:#4f496c;border-color:#f0c7d43d}
 .helper-deck-discover::after{background:#363f62;border-color:#f0c7d43d}
-.helper-question-card{padding-bottom:44px;background:linear-gradient(145deg,#ffdce51a,#ffdce500 48%,#1008141a),#58456c;color:#f3e2d5;border-color:#f0c7d43d}
+.helper-question-card{padding-top:56px;padding-bottom:44px;background:linear-gradient(145deg,#ffdce51a,#ffdce500 48%,#1008141a),#58456c;color:#f3e2d5;border-color:#f0c7d43d}
+.helper-question-label{position:absolute;top:21px;left:22px;right:22px;display:flex;align-items:center;gap:7px;font:400 11px/17px Manrope,sans-serif;letter-spacing:.02em;color:#dfcbdc}
+.helper-question-label .helper-icon{width:15px;height:15px}
 .helper-question-card .helper-activity-text{font-size:28px}
 .helper-dialogue,.helper-shared-excerpts{min-width:0;border:1px solid #49323988;border-radius:25px;overflow:hidden;background:#171516 url('/assets/helper-dialogue.svg') center/cover no-repeat}
 .helper-chat-identity{display:flex;justify-content:center;align-items:center;gap:8px;padding:16px 12px 18px;background:linear-gradient(#211b1edb,#211b1eaa,#211b1e00)}
@@ -320,6 +326,8 @@
 .audience-apart .audience-cue{color:#b4c9e2}
 .audience-grid article.audience-familiar{background:linear-gradient(110deg,#72444445,#2b202a30)}
 .audience-grid article.audience-apart{background:linear-gradient(110deg,#3d506d45,#2b202a30)}
+.experiences{padding-top:24px}
+.experiences .experience-grid{margin-top:0}
 
 .space-compact{--line:#493239;--muted:#b9a6a6}
 .space-feature-preview{display:flex;align-items:center;justify-content:center;width:100%;min-height:174px;padding:14px;border:1px solid #49323988;border-radius:21px;background:#171516 url('/assets/helper-dialogue.svg') center/cover no-repeat}
@@ -369,7 +377,7 @@
   .helper-story h2{font-size:28px}
   .helper-lavi{width:40px;height:40px}
   .helper-story .helper-activity-text{font-size:23px}
-  .helper-question-card .helper-activity-text{font-size:25px}
+  .helper-question-card .helper-activity-text{font-size:clamp(22px,6.875vw,25px)}
   .helper-private-hint{font-size:10px;line-height:16px}
   .helper-tiny{display:none}
   .helper-message{max-width:94%}
