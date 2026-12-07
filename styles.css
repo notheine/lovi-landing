@@ -310,7 +310,7 @@
 .helper-entry-copy time{right:0;bottom:0}
 
 /* Keep the space overview, without repeating the full dialogue screenshot. */
-.space-panel.space-compact{display:block;padding:40px}
+.space-panel.space-compact{display:block;padding:0;border:0;border-radius:0;background:none}
 .space-compact .space-copy{display:block}
 .space-compact .space-copy h2{max-width:none}
 .space-compact .space-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:30px}
@@ -359,6 +359,7 @@
   .helper-lavi{width:54px;height:54px}
   .helper-story .helper-action-heading{gap:13px}
   .space-compact .space-features{grid-template-columns:1fr;gap:30px;max-width:500px;margin-inline:auto}
+  .space-compact .space-copy{max-width:500px;margin-inline:auto}
   .space-feature-preview{min-height:154px}
   .space-feature-copy{margin-top:16px}
 }
@@ -376,7 +377,6 @@
   .helper-context-source h2{font-size:30px}
   .helper-shared-excerpts{padding:19px 11px}
   .helper-shared-message{width:92%;padding:10px;gap:10px}
-  .space-panel.space-compact{padding:28px 24px}
   .space-compact .space-features{margin-top:24px}
 }
 @media(max-width:360px){
@@ -388,5 +388,4 @@
   .helper-tiny{display:none}
   .helper-message{max-width:94%}
   .helper-shared-message{width:98%;gap:9px}
-  .space-panel.space-compact{padding-inline:20px}
 }
