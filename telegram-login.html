@@ -17,7 +17,7 @@
   <link rel="icon" type="image/svg+xml" href="/assets/mark.svg">
   <link rel="preload" href="/assets/lora-regular.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="/assets/manrope-regular.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=981068b7f349">
+  <link rel="stylesheet" href="/styles.css?v=ee9c67f7ef57">
   <script src="/legacy-links.js?v=189b5f68c664" defer></script>
 </head>
 <body>
@@ -51,7 +51,7 @@
       </div>
     </section>
 
-    <section class="helper-story wrap section" aria-labelledby="helper-action-title">
+    <section class="helper-story wrap section" id="about" aria-labelledby="helper-action-title">
       <h2 class="helper-action-heading" id="helper-action-title"><img class="helper-lavi" src="/assets/helper-lavi.webp" width="62" height="62" loading="lazy" alt="">Ла́ви помогает сказать важное</h2>
       <div class="helper-scene">
         <div class="helper-activity-example">
@@ -94,7 +94,7 @@
         <div class="helper-activity-example">
           <div class="helper-deck helper-deck-discover">
             <article class="helper-activity-card helper-question-card">
-              <span class="helper-question-label"><svg class="helper-icon" aria-hidden="true"><use href="#chat"/></svg>Вопрос для двоих</span>
+              <span class="helper-question-label" id="example-title"><svg class="helper-icon" aria-hidden="true"><use href="#chat"/></svg>Вопрос для двоих</span>
               <p class="helper-activity-text">Представь: мы в Милане, Balenciaga у тебя на плече. Куда пойдём этим вечером выгуливать сумочку?</p>
             </article>
           </div>
@@ -118,23 +118,22 @@
         </article>
       </div>
     </section>
-    <section class="example-section wrap section" id="about" aria-labelledby="example-title">
-      <div class="example-panel">
-        <div class="example-copy"><h2 id="example-title">Неожиданные открытия</h2><p>Посмотрите на вашу общую историю глазами партнёра. И вспомните, почему вам хочется быть именно друг с другом.</p></div>
-        <div class="example-demo">
-          <div class="sample-deck">
-          <div class="sample-stack-layer sample-stack-far" aria-hidden="true"></div>
-          <div class="sample-stack-layer sample-stack-near" aria-hidden="true"></div>
-          <div class="sample-card">
-            <span><svg aria-hidden="true"><use href="#chat"/></svg>Вопрос</span>
-            <p class="sample-question">Что тебе больше всего запомнилось из нашей поездки в Париж в мае?</p>
-            <div class="sample-answer" role="group" aria-label="Пример ответа">
-              <p>Как мы ели картошку на полу в отеле. Хочу так же в семьдесят. С тобой.</p>
-              <a class="sample-answer-action" href="#choose-platform">Написать свой ответ</a>
+    <section class="spice-section wrap section" id="with-spice" aria-labelledby="spice-title">
+      <div class="spice-panel">
+        <div class="spice-copy">
+          <p class="spice-label"><b>18+</b> Вопросы и действия</p>
+          <h2 id="spice-title">А можно поострее?</h2>
+          <p>Ла́ви подкинет откровенный вопрос или смелую идею. А дальше – как вам обоим захочется.</p>
+        </div>
+        <div class="spice-invitation">
+          <article class="spice-question" aria-label="Пример вопроса для двоих, 18+">
+            <div class="spice-question-top"><span>Вопрос для двоих <b class="spice-question-age">18+</b></span>
+          <svg class="spice-pepper" aria-hidden="true" viewBox="0 0 160 200"><defs><linearGradient id="pepper-shine" x1="110" y1="48" x2="54" y2="180" gradientUnits="userSpaceOnUse"><stop stop-color="#ff854f"/><stop offset=".38" stop-color="#f44739"/><stop offset="1" stop-color="#b71e40"/></linearGradient></defs><path d="M92 54c21-7 36 5 36 26 0 52-41 88-102 100 41-28 47-52 42-79-4-26 3-41 24-47Z" fill="url(#pepper-shine)" stroke="#ff9b764d" stroke-width="1.5"/><path d="M97 53c-2-22 9-32 26-30" stroke="#83b65d" stroke-width="9"/><path d="M76 61c8-14 25-16 37-3l-12 5-8-4-8 9-3-7-8 3Z" fill="#78a951" stroke="none"/><path d="M87 73c-8 13-5 29-5 42" stroke="#fff0d6" stroke-opacity=".65" stroke-width="5"/></svg>
             </div>
-            <span class="sample-note"><svg aria-hidden="true"><use href="#lock"/></svg><span>Ответы откроются, когда вы напишите оба.</span></span>
-          </div>
-          </div>
+            <p class="spice-question-text">Как ты относишься к групповому <span class="spice-last-word"><span class="censored-token" role="img" aria-label="Слово частично скрыто"><span class="censored-fragment" aria-hidden="true">с</span> <span class="censored-gap censored-gap-short" aria-hidden="true"></span> <span class="censored-fragment" aria-hidden="true">су</span></span>?</span></p>
+            <p class="spice-question-note"><svg aria-hidden="true"><use href="#lock"/></svg><span>Ответы откроются, когда вы напишете оба.</span></p>
+            <a class="spice-answer-action" href="#choose-platform">Написать свой ответ</a>
+          </article>
         </div>
       </div>
     </section>
@@ -188,25 +187,6 @@
     </section>
     <section class="telegram-section wrap section" id="telegram-chat" aria-labelledby="telegram-title">
       <div class="telegram-panel"><div><div class="telegram-label"><span class="telegram-mark" aria-hidden="true"><svg><use href="#telegram"/></svg></span><p class="eyebrow">Ла́ви в Telegram</p></div><h2 id="telegram-title">Общий диалог и активности в привычном мессенджере</h2></div><div><p>Подключите чат для двоих. Всё нужное будет появляться и в приложении, и в Telegram.</p><a class="text-link" href="https://t.me/lovi_moments_app"><svg aria-hidden="true"><use href="#telegram"/></svg>Подключить чат</a></div></div>
-    </section>
-    <section class="spice-section wrap section" id="with-spice" aria-labelledby="spice-title">
-      <div class="spice-panel">
-        <div class="spice-copy">
-          <p class="spice-label"><b>18+</b> Вопросы и действия</p>
-          <h2 id="spice-title">А можно поострее?</h2>
-          <p>Ла́ви подкинет откровенный вопрос или смелую идею. А дальше – как вам обоим захочется.</p>
-          <a class="spice-action" href="#choose-platform">Добавить остроты</a>
-        </div>
-        <div class="spice-invitation">
-          <article class="spice-question" aria-label="Пример вопроса из игры «Карты желаний Dark 1», 18+">
-            <div class="spice-question-top"><span>Вопрос · Dark 1</span>
-          <svg class="spice-pepper" aria-hidden="true" viewBox="0 0 160 200"><defs><linearGradient id="pepper-shine" x1="110" y1="48" x2="54" y2="180" gradientUnits="userSpaceOnUse"><stop stop-color="#ff854f"/><stop offset=".38" stop-color="#f44739"/><stop offset="1" stop-color="#b71e40"/></linearGradient></defs><path d="M92 54c21-7 36 5 36 26 0 52-41 88-102 100 41-28 47-52 42-79-4-26 3-41 24-47Z" fill="url(#pepper-shine)" stroke="#ff9b764d" stroke-width="1.5"/><path d="M97 53c-2-22 9-32 26-30" stroke="#83b65d" stroke-width="9"/><path d="M76 61c8-14 25-16 37-3l-12 5-8-4-8 9-3-7-8 3Z" fill="#78a951" stroke="none"/><path d="M87 73c-8 13-5 29-5 42" stroke="#fff0d6" stroke-opacity=".65" stroke-width="5"/></svg>
-            </div>
-            <p class="spice-question-text">Как ты относишься к <span class="censored-token" role="img" aria-label="Слово частично скрыто"><span class="censored-fragment" aria-hidden="true">груп</span> <span class="censored-gap" aria-hidden="true"></span> <span class="censored-fragment" aria-hidden="true">ому</span></span> <span class="spice-last-word"><span class="censored-token" role="img" aria-label="Слово частично скрыто"><span class="censored-fragment" aria-hidden="true">с</span> <span class="censored-gap censored-gap-short" aria-hidden="true"></span> <span class="censored-fragment" aria-hidden="true">су</span></span>?</span></p>
-            <span class="spice-question-age">18+</span>
-          </article>
-        </div>
-      </div>
     </section>
     <section class="closing wrap section" id="start" aria-labelledby="closing-title"><img src="/assets/mark.svg" width="42" height="42" alt="" loading="lazy"><h2 id="closing-title">Попробуйте Ла́ви вдвоём</h2>
       <div class="platforms" id="choose-platform" tabindex="-1" aria-label="Открыть или скачать Ла́ви внизу страницы">
