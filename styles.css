@@ -228,7 +228,10 @@
 .spice-question-top{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:36px;color:#d5a7b9;font:600 .75rem/1.4 Manrope,sans-serif;letter-spacing:.035em}
 .spice-question .spice-pepper{position:static;width:38px;height:48px;flex:none;transform:none;filter:drop-shadow(0 4px 7px #ef472e33)}
 .spice-question-text{margin:22px 0 24px;color:#f8e8ee;font:500 1.375rem/1.5 Manrope,sans-serif;letter-spacing:-.025em}
-.spice-redacted{display:inline-block;white-space:nowrap;filter:blur(2.2px);opacity:.86;color:#efc0d0;user-select:none;-webkit-user-select:none}
+.masked-word{display:inline-block;width:var(--word-width);height:auto;max-width:100%;vertical-align:-.302em;user-select:none;-webkit-user-select:none}
+.masked-word-a{--word-width:6.8125em}
+.masked-word-b{--word-width:5.8438em}
+.masked-word-c{--word-width:2.8854em}
 .spice-last-word{white-space:nowrap}
 .spice-question-age{display:inline-flex;align-items:center;min-height:25px;margin-top:auto;padding:2px 6px;border:1px solid #c78a9c80;border-radius:6px;color:#efcbd7;font:600 .6875rem/1.4 Manrope,sans-serif}
 @media(max-width:800px){.spice-panel{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding:28px}.spice-copy{display:contents}.spice-label{order:0;max-width:none;margin:0}.spice-copy h2{order:1}.spice-copy>p:not(.spice-label){order:2;margin:0}.spice-invitation{order:3;position:static;align-self:center;width:100%;max-width:420px}.spice-question{max-width:none;min-height:220px}.spice-action{order:4;align-self:flex-start;margin:0}.spice-question-text{margin-top:18px}}
@@ -309,8 +312,10 @@
 
 /* A lighter face in all three previews, using the real Manrope Light font. */
 @font-face{font-family:Manrope;src:url('/assets/manrope-light.ttf') format('truetype');font-weight:300;font-display:swap}
-.hero-card-fan p,.hero-card-fan .card-teaser{font-weight:300}
-.hero-card-fan .card-kind,.hero-card-fan .age-mark{font-weight:300}
+.hero-card-fan p,.hero-card-fan .card-teaser{font-weight:600}
+.hero-card-fan .card-kind{font:300 .75rem/1.5 Manrope,sans-serif}
+.hero-card-fan .card-kind svg{width:15px;height:15px}
+.hero-card-fan .age-mark{font:300 .6875rem/1.5 Manrope,sans-serif}
 
 .space-compact{--line:#493239;--muted:#b9a6a6}
 .space-feature-preview{display:flex;align-items:center;justify-content:center;width:100%;min-height:174px;padding:14px;border:1px solid #49323988;border-radius:21px;background:#171516 url('/assets/helper-dialogue.svg') center/cover no-repeat}
@@ -323,6 +328,7 @@
 .space-photo-message>img{display:block;width:100%;height:100px;object-fit:cover;border-radius:13px}
 .space-photo-message figcaption{padding:7px 5px 4px;color:#f0e8de;font:400 14px/20px Manrope,sans-serif}
 .space-feature-copy{margin-top:20px}
+.space-compact .space-feature-copy>p{font-size:.9375rem;line-height:1.6}
 
 @media(max-width:850px){
   .helper-scene{grid-template-columns:minmax(0,1fr);gap:22px;max-width:500px;margin-inline:auto;margin-top:24px}
