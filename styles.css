@@ -590,8 +590,10 @@
 .plans-brand svg{fill:#ffda80;stroke:none;width:23px}
 .plans h2{margin:12px auto 26px;line-height:1.07;font-size:clamp(2.4rem,4.1vw,3.8rem)}
 .plans-perks{display:inline-grid;text-align:left;gap:13px;font-size:1rem;color:#f6dfe0;list-style:none;padding:0;margin:0;line-height:1.45}
-.plans-perks li{display:flex;align-items:center;gap:13px}
-.plans-perks svg{color:#ffcb98;width:21px;height:21px}
+.plans-perks li{display:flex;align-items:flex-start;gap:13px}
+.plans-perks span{min-width:0;text-wrap:pretty;overflow-wrap:anywhere}
+.plans-perks strong{font-weight:600;color:#fff4ea}
+.plans-perks svg{margin-top:.07em;color:#ffcb98;width:21px;height:21px}
 .plans-form{min-width:0;width:100%;max-width:468px;justify-self:center}
 .plans-form fieldset{margin:0;padding:0;border:0;min-width:0}
 .plans-form legend{padding:0;margin-bottom:24px;font:400 clamp(1.7rem,2.4vw,2.2rem)/1.22 Lora,serif;letter-spacing:-.03em}
